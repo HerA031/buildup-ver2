@@ -1,3 +1,3 @@
-export default function NotfoundPage() {
-    return <h1>NotfoundPage</h1>
+export default function NotFoundPage() {
+    return <h1>NotFoundPage</h1>
 }

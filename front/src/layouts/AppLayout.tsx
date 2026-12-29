@@ -8,11 +8,11 @@ export default function AppLayout() {
         <nav style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
           <NavLink to="/diary">달력</NavLink>
           <NavLink to="/diary/timeline">타임라인</NavLink>
-          <NavLink to="/diary/new">기록 쓰기</NavLink>
+          <NavLink to="/diary/new">기록쓰기</NavLink>
           <NavLink to="/profile">프로필</NavLink>
         </nav>
       </aside>
-      <main style={{ flex: 1, padding: 40 }}>
+      <main>
         <Outlet />
       </main>
     </div>

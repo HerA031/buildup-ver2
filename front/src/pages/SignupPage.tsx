@@ -1,3 +1,3 @@
 export default function SignupPage() {
-    return <h1>SignupPage</h1>
+    return <h1>회원가입</h1>
 }
